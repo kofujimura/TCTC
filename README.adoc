@@ -29,9 +29,11 @@ Identity standards such as ERC-8004 (Trustless Agents) answer _who_ an agent is 
 [[tctc-mcp]]
 === MCP Server: tctc-mcp
 
-image::images/tctc-mcp-demo-thumb.png[Watch the 60-second demo video, 100%, link=https://www.youtube.com/watch?v=o547bwYT32A]
+image::images/tctc-ica2026-video-thumb.png[Watch the 6-minute demo video, 100%, link=https://www.youtube.com/watch?v=TfY5YMLWOZA]
 
-_60-second demo: a human grants an AI agent a minting permission, the agent verifies it on-chain and mints; the human burns the role token, and the agent instantly loses the capability._
+_6-minute demo, from the IEEE ICA 2026 talk "Grant Once, Revoke Everywhere": one token in the agent's wallet is accepted by four applications (two MCP servers, a web API and a smart contract), a 30-minute pass from a second issuer expires with no transaction, and one burn closes every door at once. The dashboard scenes are recorded live on Sepolia._
+
+The earlier https://www.youtube.com/watch?v=o547bwYT32A[60-second demo] shows the kill switch from inside an MCP client: the agent verifies its role on-chain and mints; the human burns the role token, and the agent instantly loses the capability.
 
 https://github.com/kofujimura/tctc-mcp[*tctc-mcp*] connects TCTC to AI agents through the Model Context Protocol (MCP), so any MCP-compatible agent (Claude Code, Claude Desktop, and others) can use it out of the box:
 

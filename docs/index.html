@@ -369,8 +369,11 @@
             <a href="https://github.com/kofujimura/tctc-skills" target="_blank" rel="noreferrer">delegation rules</a>
             for the agents themselves.</span></li>
           <li><span><strong>See it happen.</strong>
-            <a href="https://www.youtube.com/watch?v=o547bwYT32A" target="_blank" rel="noreferrer">60-second demo</a>:
-            grant → agent mints → burn → agent instantly loses the capability.</span></li>
+            <a href="https://www.youtube.com/watch?v=TfY5YMLWOZA" target="_blank" rel="noreferrer">6-minute demo</a>
+            from the IEEE ICA 2026 talk: one token opens four applications, a pass expires
+            with no transaction, one burn closes them all. Or the
+            <a href="https://www.youtube.com/watch?v=o547bwYT32A" target="_blank" rel="noreferrer">60-second demo</a>
+            inside an MCP client.</span></li>
         </ul>
       </div>
     </div>
@@ -444,15 +447,17 @@
     <h2>A general-purpose permission manager</h2>
     <p class="lead">
       The <a href="https://tctc-mcp.vercel.app/" target="_blank" rel="noreferrer">TCTC Dashboard</a>
-      makes the whole model clickable: inspect any ERC-7303 contract, watch role verdicts and
-      balance evidence live, grant and revoke as the issuer, and deploy new certificate
-      collections straight from a browser wallet. Not just for AI delegation —
+      makes the whole model clickable. Its first screen shows who holds what: you and your
+      agents, each token naming its issuer, what it opens and how long it lasts. Under
+      <em>Manage</em>, inspect any ERC-7303 contract, watch role verdicts and balance evidence
+      live, grant and revoke as the issuer, and deploy new certificate collections straight
+      from a browser wallet. Not just for AI delegation —
       <strong>any on-chain permission, managed like tokens</strong>.
     </p>
-    <a class="shot" href="https://tctc-mcp.vercel.app/" target="_blank" rel="noreferrer">
-      <img src="assets/dashboard.png" alt="TCTC Dashboard screenshot: a target contract inspected, MINTER_ROLE HAS ROLE with balance evidence, issuer grant/revoke controls">
+    <a class="shot" href="https://tctc-mcp.vercel.app/?story=ica2026&amp;scene=3" target="_blank" rel="noreferrer">
+      <img src="assets/dashboard-agents.png" alt="TCTC Dashboard screenshot: Mika and her agent Kit; each card is a token that names its issuer, what it opens and how long it lasts">
     </a>
-    <p class="shot-caption">Live on Sepolia — roles, evidence, and issuer controls in one page. Click to open.</p>
+    <p class="shot-caption">The first screen in story mode (sample data): Mika's agent Kit holds tokens from two issuers that share no administrator. Click to open.</p>
   </div>
 </section>
 
